@@ -1,0 +1,42 @@
+{
+  "schema": "storeamo.verification-report.v1",
+  "app_id": "archivamo-preview",
+  "version": "0.2.0",
+  "version_code": "2",
+  "application_id": "com.desarrollamo.archivamo.preview",
+  "artifact_url": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/.release-input/ArchivAMO-0.2.0-preview.apk",
+  "sha256": "f130ec70211b5da5b440be91ca9af6716ffdb1e91a44838953d6cdd8f2a12579",
+  "size_bytes": 45554,
+  "signing_cert_sha256": "b473a635c89a1a04786254947f8a2e1c48ca0046eaf0c98842fffafb84fe2aa9",
+  "verified": false,
+  "checks": {
+    "integrity": {
+      "status": "PASS",
+      "evidence": "SHA-256 y APK firmado verificados al compilar."
+    },
+    "application_id": {
+      "status": "PASS",
+      "evidence": "0.2.0, 2, com.desarrollamo.archivamo.preview, Android API 30 a 35."
+    },
+    "signature": {
+      "status": "PASS",
+      "evidence": "Firma de la Preview comprobada con apksigner."
+    },
+    "permissions": {
+      "status": "PASS",
+      "evidence": "Acceso al almacenamiento compartido con autorización del usuario. Sin INTERNET."
+    },
+    "tests": {
+      "status": "SKIP",
+      "evidence": "Pasaron 24 comprobaciones JVM de archivos y las pruebas de índice por fecha. Pendiente prueba en Android."
+    },
+    "https": {
+      "status": "SKIP",
+      "evidence": "Verificar URL tras publicación."
+    },
+    "update_continuity": {
+      "status": "SKIP",
+      "evidence": "La Preview se instala en paralelo; no reemplaza el APK 0.1.0."
+    }
+  }
+}
