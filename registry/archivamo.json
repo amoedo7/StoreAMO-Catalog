@@ -1,0 +1,57 @@
+{
+  "schema": "storeamo.app.v1",
+  "id": "archivamo",
+  "name": "ArchivAMO",
+  "tagline": "Tus archivos y tu galería, en el mismo lugar.",
+  "description": "Explorador local para Android: buscá, copiá y mové archivos del almacenamiento compartido. Galería de fotos y vídeos y papelera reversible. Sin cuenta, publicidad ni permiso de Internet.",
+  "category": "Herramientas",
+  "audience": "team",
+  "featured": false,
+  "status": "candidate",
+  "supported_platforms": [
+    "android"
+  ],
+  "source": {
+    "visibility": "private"
+  },
+  "distribution": {
+    "repository": "amoedo7/StoreAMO-Catalog",
+    "mode": "direct-artifacts"
+  },
+  "store": {
+    "homepage": "https://desarrollamo.com.ar",
+    "screenshots": [],
+    "notes": "Candidato de prueba. Android 11 o superior. Pide acceso especial al almacenamiento compartido. Probá con copias prescindibles; no hay prueba funcional en un teléfono aún. La firma de prueba no garantiza una actualización directa a la versión estable."
+  },
+  "verification": {
+    "policy": "storeamo-default-v1",
+    "required_checks": [
+      "integrity",
+      "application-id",
+      "signature",
+      "permissions",
+      "tests",
+      "https",
+      "update-continuity"
+    ]
+  },
+  "artifacts": [
+    {
+      "platform": "android",
+      "arch": "universal",
+      "format": "apk",
+      "version": "0.1.0",
+      "version_code": "1",
+      "url": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/.release-input/ArchivAMO-0.1.0-prueba.apk",
+      "sha256": "9065ad71e5c7a43dba7f4624bfc32a068b94f281c5c2104f0e5c900a22713713",
+      "size_bytes": 33266,
+      "min_os": "Android 11 (API 30)",
+      "application_id": "com.desarrollamo.archivamo",
+      "signing_cert_sha256": "29f7a4d3d2de023761e0e9f3fc125ed6ea1ffcadcb6c1bd5757a4be7bfb0bec4",
+      "verified": false,
+      "verification_report": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/verification-reports/archivamo-v0.1.0-prueba.json",
+      "release_url": null,
+      "source": "distribution-registry"
+    }
+  ]
+}

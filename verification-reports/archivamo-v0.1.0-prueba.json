@@ -1,0 +1,42 @@
+{
+  "schema": "storeamo.verification-report.v1",
+  "app_id": "archivamo",
+  "version": "0.1.0",
+  "version_code": "1",
+  "application_id": "com.desarrollamo.archivamo",
+  "artifact_url": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/.release-input/ArchivAMO-0.1.0-prueba.apk",
+  "sha256": "9065ad71e5c7a43dba7f4624bfc32a068b94f281c5c2104f0e5c900a22713713",
+  "size_bytes": 33266,
+  "signing_cert_sha256": "29f7a4d3d2de023761e0e9f3fc125ed6ea1ffcadcb6c1bd5757a4be7bfb0bec4",
+  "verified": false,
+  "checks": {
+    "integrity": {
+      "status": "PASS",
+      "evidence": "SHA-256 medido sobre APK compilado."
+    },
+    "application_id": {
+      "status": "PASS",
+      "evidence": "aapt2: com.desarrollamo.archivamo, versión 0.1.0 (1), minSdk 30, targetSdk 35."
+    },
+    "signature": {
+      "status": "PASS",
+      "evidence": "apksigner verifica la firma de prueba; no es firma estable."
+    },
+    "permissions": {
+      "status": "PASS",
+      "evidence": "Manifiesto: MANAGE_EXTERNAL_STORAGE; sin INTERNET. El permiso requiere consentimiento explícito."
+    },
+    "tests": {
+      "status": "SKIP",
+      "evidence": "24 comprobaciones JVM pasaron. Prueba funcional en dispositivo pendiente."
+    },
+    "https": {
+      "status": "SKIP",
+      "evidence": "La disponibilidad debe comprobarse después de publicar."
+    },
+    "update_continuity": {
+      "status": "SKIP",
+      "evidence": "Primera versión de prueba; no se garantiza continuidad de firma con la estable."
+    }
+  }
+}
