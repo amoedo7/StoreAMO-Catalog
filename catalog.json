@@ -1,7 +1,7 @@
 {
   "schema": "storeamo.catalog.v1",
   "catalog_version": 3,
-  "generated_at": "2026-12-18T22:19:26+00:00",
+  "generated_at": "2026-12-18T22:49:45+00:00",
   "generation": {
     "mode": "public-repositories+sanitized-registry",
     "owner": "amoedo7",
@@ -3638,17 +3638,17 @@
           "platform": "android",
           "arch": null,
           "format": "apk",
-          "version": "0.4.3.87",
+          "version": "0.4.3.89",
           "version_code": "430087",
-          "url": "https://github.com/amoedo7/StoreAMO/releases/download/v0.4.3.87/StoreAMO-0.4.3.87.apk",
-          "sha256": "50a53f30211d9b0422d37dbf77e9cc4b0ead8bd6def1a2f7d7e98dc9fb005cb1",
-          "size_bytes": 6195121,
+          "url": "https://github.com/amoedo7/StoreAMO/releases/download/v0.4.3.89/StoreAMO-0.4.3.89.apk",
+          "sha256": "2fdecf8dd54ebe409f3e538731814a9fc72aad730f390d948fde2a8ec11bb08c",
+          "size_bytes": 6203313,
           "min_os": "Android 8.0",
           "application_id": "com.desarrollamo.storeamo",
           "signing_cert_sha256": "7bd60fd751723041cf2802bea01fbd83700410a1fd2dd019cacbcd739cb72dcf",
           "verified": false,
           "verification_report": null,
-          "release_url": "https://github.com/amoedo7/StoreAMO/releases/tag/v0.4.3.87",
+          "release_url": "https://github.com/amoedo7/StoreAMO/releases/tag/v0.4.3.89",
           "source": "github-release"
         }
       ],

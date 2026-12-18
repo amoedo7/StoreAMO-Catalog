@@ -1,11 +1,66 @@
 {
   "schema": "storeamo.news.v1",
-  "generated_at": "2026-12-18T22:19:47.808908+00:00",
+  "generated_at": "2026-12-18T22:50:00.334291+00:00",
   "privacy": {
     "public_repositories": "recent public commit summaries",
     "private_repositories": "sanitized registry activity only"
   },
   "items": [
+    {
+      "id": "archivamo-preview-registry-7e4757dcedb5",
+      "app_id": "archivamo-preview",
+      "app_name": "ArchivAMO Preview",
+      "type": "candidate",
+      "title": "ArchivAMO Preview avanza como candidate",
+      "summary": "Se actualizó su información pública de distribución o verificación.",
+      "published_at": "2026-12-18T22:49:32+00:00",
+      "status": "candidate",
+      "source_visibility": "private"
+    },
+    {
+      "id": "storeamo-c022de733568",
+      "app_id": "storeamo",
+      "app_name": "StoreAMO",
+      "type": "release",
+      "title": "Nueva versión de StoreAMO",
+      "summary": "StoreAMO 0.4.3.89: progreso de instalación medido",
+      "published_at": "2026-12-18T22:41:31+00:00",
+      "status": "development",
+      "source_visibility": "public"
+    },
+    {
+      "id": "storeamo-3181da78ea46",
+      "app_id": "storeamo",
+      "app_name": "StoreAMO",
+      "type": "release",
+      "title": "Nueva versión de StoreAMO",
+      "summary": "StoreAMO 0.4.3.89: show measured install progress and a stage log",
+      "published_at": "2026-12-18T22:39:42+00:00",
+      "status": "development",
+      "source_visibility": "public"
+    },
+    {
+      "id": "storeamo-632b391f5265",
+      "app_id": "storeamo",
+      "app_name": "StoreAMO",
+      "type": "release",
+      "title": "Nueva versión de StoreAMO",
+      "summary": "StoreAMO 0.4.3.88: abrir ficha desde Buenas Nuevas",
+      "published_at": "2026-12-18T22:27:20+00:00",
+      "status": "development",
+      "source_visibility": "public"
+    },
+    {
+      "id": "storeamo-6d2443dbd3f9",
+      "app_id": "storeamo",
+      "app_name": "StoreAMO",
+      "type": "release",
+      "title": "Nueva versión de StoreAMO",
+      "summary": "prepare signed StoreAMO 0.4.3.88 update",
+      "published_at": "2026-12-18T22:24:19+00:00",
+      "status": "development",
+      "source_visibility": "public"
+    },
     {
       "id": "archivamo-registry-c93bbe5cc88f",
       "app_id": "archivamo",
