@@ -458,7 +458,7 @@
       "id": "archivamo",
       "name": "ArchivAMO",
       "tagline": "Tus archivos y tu galería, en el mismo lugar.",
-      "description": "Explorador local para Android: buscá, copiá y mové archivos del almacenamiento compartido. Galería de fotos y vídeos y papelera reversible. Sin cuenta, publicidad ni permiso de Internet.",
+      "description": "Gestor local para Android con visores internos de fotos, videos, PDF y texto, galería con salto por mes y papelera reversible. Sin permiso de Internet.",
       "category": "Herramientas",
       "audience": "team",
       "featured": false,
@@ -470,7 +470,7 @@
       "store": {
         "homepage": "https://desarrollamo.com.ar",
         "screenshots": [],
-        "notes": "Candidato de prueba. Android 11 o superior. Pide acceso especial al almacenamiento compartido. Probá con copias prescindibles; no hay prueba funcional en un teléfono aún. La firma de prueba no garantiza una actualización directa a la versión estable."
+        "notes": "Migración única desde 0.1.0: respaldá tus archivos y restaurá o copiá el contenido de la papelera antes de desinstalar sólo ArchivAMO 0.1.0. Después instalá 0.2.0 desde esta misma ficha. Conserva el paquete original con una nueva firma permanente; Android no admite instalarla encima de 0.1.0. No desinstala Preview automáticamente."
       },
       "verification": {
         "policy": "storeamo-default-v1",
@@ -489,16 +489,16 @@
           "platform": "android",
           "arch": "universal",
           "format": "apk",
-          "version": "0.1.0",
-          "version_code": "1",
-          "url": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/.release-input/ArchivAMO-0.1.0-prueba.apk",
-          "sha256": "9065ad71e5c7a43dba7f4624bfc32a068b94f281c5c2104f0e5c900a22713713",
-          "size_bytes": 33266,
+          "version": "0.2.0",
+          "version_code": "2",
+          "url": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/.release-input/ArchivAMO-0.2.0.apk",
+          "sha256": "f1e919ba0600c180072b0cd95b9c36dcf590867556b919b6fd2c128993e89ff5",
+          "size_bytes": 49650,
           "min_os": "Android 11 (API 30)",
           "application_id": "com.desarrollamo.archivamo",
-          "signing_cert_sha256": "29f7a4d3d2de023761e0e9f3fc125ed6ea1ffcadcb6c1bd5757a4be7bfb0bec4",
+          "signing_cert_sha256": "1bfafd4068f8ad080810a32de5d0426d793ba5605b58fbda24f445b5c799d324",
           "verified": false,
-          "verification_report": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/verification-reports/archivamo-v0.1.0-prueba.json",
+          "verification_report": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/verification-reports/archivamo-v0.2.0.json",
           "release_url": null,
           "source": "distribution-registry"
         }
