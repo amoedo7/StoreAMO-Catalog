@@ -1,11 +1,22 @@
 {
   "schema": "storeamo.news.v1",
-  "generated_at": "2026-12-18T21:55:33.252846+00:00",
+  "generated_at": "2026-12-18T22:19:47.808908+00:00",
   "privacy": {
     "public_repositories": "recent public commit summaries",
     "private_repositories": "sanitized registry activity only"
   },
   "items": [
+    {
+      "id": "archivamo-registry-c93bbe5cc88f",
+      "app_id": "archivamo",
+      "app_name": "ArchivAMO",
+      "type": "candidate",
+      "title": "ArchivAMO avanza como candidate",
+      "summary": "Se actualizó su información pública de distribución o verificación.",
+      "published_at": "2026-12-18T22:18:59+00:00",
+      "status": "candidate",
+      "source_visibility": "private"
+    },
     {
       "id": "musicamo-bf81de5179aa",
       "app_id": "musicamo",
