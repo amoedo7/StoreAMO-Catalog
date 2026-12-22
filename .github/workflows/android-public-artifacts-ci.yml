@@ -31,18 +31,21 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - uses: android-actions/setup-android@v3
       - name: Verify APK integrity, signature and identity
         shell: bash
         run: |
           set -euo pipefail
-          sdkmanager "build-tools;35.0.0"
+          sdk_root="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}"
+          test -n "$sdk_root"
+          build_tools="$sdk_root/build-tools/35.0.0"
+          test -x "$build_tools/apksigner"
+          test -x "$build_tools/aapt"
           APK='${{ matrix.path }}'
           test -s "$APK"
           unzip -tqq "$APK"
           printf '%s  %s\n' '${{ matrix.sha }}' "$APK" | sha256sum -c -
-          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$APK"
-          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$APK" | tee /tmp/badging.txt
+          "$build_tools/apksigner" verify --verbose --print-certs "$APK"
+          "$build_tools/aapt" dump badging "$APK" | tee /tmp/badging.txt
           grep -Fq "package: name='${{ matrix.package }}'" /tmp/badging.txt
           grep -Fq "versionCode='${{ matrix.code }}'" /tmp/badging.txt
           grep -Fq "versionName='${{ matrix.version }}'" /tmp/badging.txt
