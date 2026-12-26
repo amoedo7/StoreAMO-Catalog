@@ -1,7 +1,7 @@
 {
   "schema": "storeamo.catalog.v1",
   "catalog_version": 3,
-  "generated_at": "2026-12-26T16:10:21+00:00",
+  "generated_at": "2026-12-26T16:22:36+00:00",
   "generation": {
     "mode": "public-repositories+sanitized-registry",
     "owner": "amoedo7",
@@ -32,7 +32,7 @@
       "store": {
         "homepage": "https://desarrollamo.com.ar",
         "screenshots": [],
-        "notes": "0.1.1 permite capturas en la bandeja; el diálogo de credenciales sigue protegido. Actualización sobre 0.1.0 sin desinstalar, firma idéntica. En 0.1.0 se verificó una aprobación de prueba desde Android; falta confirmar capturas en 0.1.1."
+        "notes": "0.1.2: bandeja rediseñada, pestañas Pendientes e Historial, tarjetas compactas, detalles bajo demanda, estado de conexión y Copiar para IA sin claves ni contenido. Capturas de bandeja, diálogo de credenciales protegido. Actualización sin desinstalar, firma estable. 0.1.0/0.1.1 comprobadas en Android; falta validar nueva interfaz en teléfono."
       },
       "verification": {
         "policy": "storeamo-default-v1",
@@ -51,17 +51,17 @@
           "platform": "android",
           "arch": "universal",
           "format": "apk",
-          "version": "0.1.1",
-          "version_code": "2",
-          "url": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/public-artifacts/aprobamo/0.1.1/AprobAMO-0.1.1.apk",
-          "sha256": "463eedbc949abd26756a303aaf105d400e5f15260dc0d7d0edeed0d3b30c15a9",
-          "size_bytes": 25167,
+          "version": "0.1.2",
+          "version_code": "3",
+          "url": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/public-artifacts/aprobamo/0.1.2/AprobAMO-0.1.2.apk",
+          "sha256": "5614af0954b3251b69aa18c8e44293def928d44574fbd6ec16b2e6608fe0f568",
+          "size_bytes": 29263,
           "min_os": "Android 8.0 (API 26)",
           "application_id": "com.desarrollamo.aprobamo",
           "signing_cert_sha256": "997c7f3be64abead4a34dd25acf8125a6b237fb4d1399d7b8ce59666af17322a",
           "verified": false,
           "verification_report": null,
-          "release_url": "https://github.com/amoedo7/StoreAMO-Catalog/tree/main/public-artifacts/aprobamo/0.1.1",
+          "release_url": "https://github.com/amoedo7/StoreAMO-Catalog/tree/main/public-artifacts/aprobamo/0.1.2",
           "source": "distribution-registry"
         }
       ],
