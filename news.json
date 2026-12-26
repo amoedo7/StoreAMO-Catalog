@@ -1,11 +1,22 @@
 {
   "schema": "storeamo.news.v1",
-  "generated_at": "2026-12-26T12:56:18.867856+00:00",
+  "generated_at": "2026-12-26T14:24:24.934141+00:00",
   "privacy": {
     "public_repositories": "recent public commit summaries",
     "private_repositories": "sanitized registry activity only"
   },
   "items": [
+    {
+      "id": "aprobamo-registry-8829a3095fb5",
+      "app_id": "aprobamo",
+      "app_name": "AprobAMO",
+      "type": "candidate",
+      "title": "AprobAMO avanza como candidate",
+      "summary": "Se actualizó su información pública de distribución o verificación.",
+      "published_at": "2026-12-26T14:23:54+00:00",
+      "status": "candidate",
+      "source_visibility": "private"
+    },
     {
       "id": "archivamo-registry-c3d33dbd6986",
       "app_id": "archivamo",
