@@ -1,7 +1,7 @@
 {
   "schema": "storeamo.catalog.v1",
   "catalog_version": 3,
-  "generated_at": "2026-12-26T21:45:05+00:00",
+  "generated_at": "2026-12-26T23:49:57+00:00",
   "generation": {
     "mode": "public-repositories+sanitized-registry",
     "owner": "amoedo7",
@@ -3449,6 +3449,33 @@
       ],
       "repository": "https://github.com/amoedo7/StoreAMO-Catalog/tree/main/factoryamo-builds/FAMO-20260822-201753-13807/Batch40",
       "source_manifest": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/registry/repetamo.json"
+    },
+    {
+      "id": "resenamo",
+      "name": "ReseñAMO",
+      "tagline": "Tu reputación, tu próximo cliente.",
+      "description": "Servicio de DesarrollAMO para mejorar perfiles de Google y facilitar reseñas auténticas. La aplicación web instalable incluye una autoauditoría gratuita, recomendaciones personalizadas y contacto con DesarrollAMO. No compra reseñas ni consulta automáticamente Google.",
+      "category": "Servicios",
+      "audience": "public",
+      "featured": false,
+      "status": "candidate",
+      "supported_platforms": [
+        "web"
+      ],
+      "source_visibility": "private",
+      "store": {
+        "homepage": "https://resenamo-desarrollamo.juan-amoedo7.chatgpt.site/",
+        "icon": "https://resenamo-desarrollamo.juan-amoedo7.chatgpt.site/icon-512.png",
+        "privacy_url": "https://resenamo-desarrollamo.juan-amoedo7.chatgpt.site/privacy.html",
+        "screenshots": [],
+        "notes": "PWA 0.1.0 · Abrí el enlace web HTTPS y elegí Instalar aplicación en el navegador compatible. No se distribuye un APK nativo."
+      },
+      "verification": {
+        "policy": "storeamo-default-v1"
+      },
+      "artifacts": [],
+      "repository": "https://resenamo-desarrollamo.juan-amoedo7.chatgpt.site/",
+      "source_manifest": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/registry/resenamo.json"
     },
     {
       "id": "respiramo",

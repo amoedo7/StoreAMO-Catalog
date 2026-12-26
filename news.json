@@ -1,11 +1,22 @@
 {
   "schema": "storeamo.news.v1",
-  "generated_at": "2026-12-26T21:45:31.657797+00:00",
+  "generated_at": "2026-12-26T23:50:13.451378+00:00",
   "privacy": {
     "public_repositories": "recent public commit summaries",
     "private_repositories": "sanitized registry activity only"
   },
   "items": [
+    {
+      "id": "resenamo-registry-453b913ec956",
+      "app_id": "resenamo",
+      "app_name": "ReseñAMO",
+      "type": "candidate",
+      "title": "ReseñAMO avanza como candidate",
+      "summary": "Se actualizó su información pública de distribución o verificación.",
+      "published_at": "2026-12-26T23:49:43+00:00",
+      "status": "candidate",
+      "source_visibility": "private"
+    },
     {
       "id": "aprobamo-registry-6d34ee91ada0",
       "app_id": "aprobamo",
