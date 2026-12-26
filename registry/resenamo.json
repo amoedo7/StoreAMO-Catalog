@@ -1,0 +1,31 @@
+{
+  "schema": "storeamo.app.v1",
+  "id": "resenamo",
+  "name": "ReseñAMO",
+  "tagline": "Tu reputación, tu próximo cliente.",
+  "description": "Servicio de DesarrollAMO para mejorar perfiles de Google y facilitar reseñas auténticas. La aplicación web instalable incluye una autoauditoría gratuita, recomendaciones personalizadas y contacto con DesarrollAMO. No compra reseñas ni consulta automáticamente Google.",
+  "category": "Servicios",
+  "status": "candidate",
+  "audience": "public",
+  "featured": false,
+  "supported_platforms": [
+    "web"
+  ],
+  "source": {
+    "visibility": "private"
+  },
+  "distribution": {
+    "mode": "external"
+  },
+  "store": {
+    "homepage": "https://resenamo-desarrollamo.juan-amoedo7.chatgpt.site/",
+    "icon": "https://resenamo-desarrollamo.juan-amoedo7.chatgpt.site/icon-512.png",
+    "privacy_url": "https://resenamo-desarrollamo.juan-amoedo7.chatgpt.site/privacy.html",
+    "screenshots": [],
+    "notes": "PWA 0.1.0 · Abrí el enlace web HTTPS y elegí Instalar aplicación en el navegador compatible. No se distribuye un APK nativo."
+  },
+  "verification": {
+    "policy": "storeamo-default-v1"
+  },
+  "artifacts": []
+}
