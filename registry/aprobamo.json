@@ -1,0 +1,57 @@
+{
+  "schema": "storeamo.app.v1",
+  "id": "aprobamo",
+  "name": "AprobAMO",
+  "tagline": "Tu bandeja de decisiones de DesarrollAMO.",
+  "description": "Cliente Android de MesaIAMO para consultar solicitudes, revisar su alcance y registrar decisiones. Aprobar todo solo incluye acciones internas elegibles de la vista previa. No sustituye confirmaciones nativas de otros proveedores.",
+  "category": "Productividad",
+  "audience": "team",
+  "featured": true,
+  "status": "candidate",
+  "supported_platforms": [
+    "android"
+  ],
+  "source": {
+    "visibility": "private"
+  },
+  "distribution": {
+    "repository": "amoedo7/StoreAMO-Catalog",
+    "mode": "direct-artifacts"
+  },
+  "store": {
+    "homepage": "https://desarrollamo.com.ar",
+    "screenshots": [],
+    "notes": "Versión 0.1.0 firmada con identidad estable. API autenticada y pruebas de lectura, decisión sintética y repetición idempotente verificadas. Requiere credencial exclusiva de AprobAMO; no pide claves de GitHub. Prueba de instalación física Android pendiente, no StoreAMO Verified todavía."
+  },
+  "artifacts": [
+    {
+      "platform": "android",
+      "arch": "universal",
+      "format": "apk",
+      "version": "0.1.0",
+      "version_code": "1",
+      "url": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/public-artifacts/aprobamo/0.1.0/AprobAMO-0.1.0.apk",
+      "sha256": "6d5c581ce3ba6bf562cca3acb1f7af8c8328a9dcf14f493882e2fd7a174a5692",
+      "size_bytes": 21071,
+      "min_os": "Android 8.0 (API 26)",
+      "application_id": "com.desarrollamo.aprobamo",
+      "signing_cert_sha256": "997c7f3be64abead4a34dd25acf8125a6b237fb4d1399d7b8ce59666af17322a",
+      "verified": false,
+      "verification_report": null,
+      "release_url": "https://github.com/amoedo7/StoreAMO-Catalog/tree/main/public-artifacts/aprobamo/0.1.0",
+      "source": "distribution-registry"
+    }
+  ],
+  "verification": {
+    "policy": "storeamo-default-v1",
+    "required_checks": [
+      "integrity",
+      "application-id",
+      "signature",
+      "permissions",
+      "https",
+      "tests",
+      "device-smoke"
+    ]
+  }
+}

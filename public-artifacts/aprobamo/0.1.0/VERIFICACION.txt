@@ -1,0 +1,2 @@
+AprobAMO 0.1.0 — candidate interno
+APK release no-debug. Android API 26+, target 35. INTERNET únicamente. Firma RSA3072 estable, APK v2/v3. 53 pruebas locales; API aislada probada mediante listado, vista previa y decisión sintética con respuesta 200, reenvío idempotente. No se ha verificado instalación física o la cuenta del operador desde Android. No declara StoreAMO Verified. No incluye secretos ni permisos de proveedores.
