@@ -1,7 +1,7 @@
 {
   "schema": "storeamo.catalog.v1",
   "catalog_version": 3,
-  "generated_at": "2026-12-27T14:58:06+00:00",
+  "generated_at": "2026-12-27T15:44:48+00:00",
   "generation": {
     "mode": "public-repositories+sanitized-registry",
     "owner": "amoedo7",
@@ -229,6 +229,58 @@
       ],
       "repository": "https://desarrollamo.com.ar",
       "source_manifest": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/registry/couchtoolsamo.json"
+    },
+    {
+      "id": "escuchamo",
+      "name": "EscuchAMO",
+      "tagline": "Escuchá, entendé y convertí reuniones en acuerdos.",
+      "description": "Asistente local de reuniones Android: grabación presencial consentida, importación y reproducción de audios, objetivos, notas y acta exportable. Dictado local si el dispositivo lo admite; comparte audio y texto por decisión del usuario. No graba llamadas internas ni envía datos automáticamente.",
+      "category": "Productividad",
+      "audience": "team",
+      "featured": true,
+      "status": "candidate",
+      "supported_platforms": [
+        "android"
+      ],
+      "source_visibility": "private",
+      "store": {
+        "homepage": "https://desarrollamo.com.ar",
+        "screenshots": [],
+        "notes": "Primera versión Android 0.1.0. Grabación visible, importación, acta editable, respaldo individual de audio/texto. 19 pruebas lógicas; pendiente prueba física. Sin motor de transcripción de archivos ni integración automática con IA."
+      },
+      "verification": {
+        "policy": "storeamo-default-v1",
+        "required_checks": [
+          "integrity",
+          "application-id",
+          "signature",
+          "permissions",
+          "https",
+          "tests",
+          "device-smoke"
+        ]
+      },
+      "artifacts": [
+        {
+          "platform": "android",
+          "arch": "universal",
+          "format": "apk",
+          "version": "0.1.0",
+          "version_code": "1",
+          "url": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/public-artifacts/escuchamo/0.1.0/EscuchAMO-0.1.0.apk",
+          "sha256": "41705dad8fe4a61e3a1349a438e5f3e27749eeca7fef8a3d137abade5a742886",
+          "size_bytes": 33262,
+          "min_os": "Android 8.0 (API 26)",
+          "application_id": "com.desarrollamo.escuchamo",
+          "signing_cert_sha256": "d399db8b731386951d7fc132c42fc7a37a06a85dbce5106730c6ca7617f53d86",
+          "verified": false,
+          "verification_report": null,
+          "release_url": "https://github.com/amoedo7/StoreAMO-Catalog/tree/main/public-artifacts/escuchamo/0.1.0",
+          "source": "distribution-registry"
+        }
+      ],
+      "repository": "https://desarrollamo.com.ar",
+      "source_manifest": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/registry/escuchamo.json"
     },
     {
       "id": "factoryamo",
