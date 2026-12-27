@@ -1,11 +1,22 @@
 {
   "schema": "storeamo.news.v1",
-  "generated_at": "2026-12-27T08:46:46.439401+00:00",
+  "generated_at": "2026-12-27T14:58:30.648977+00:00",
   "privacy": {
     "public_repositories": "recent public commit summaries",
     "private_repositories": "sanitized registry activity only"
   },
   "items": [
+    {
+      "id": "couchtoolsamo-registry-10ae86e353dc",
+      "app_id": "couchtoolsamo",
+      "app_name": "CouchToolsAMO",
+      "type": "candidate",
+      "title": "CouchToolsAMO avanza como candidate",
+      "summary": "Se actualizó su información pública de distribución o verificación.",
+      "published_at": "2026-12-27T14:57:49+00:00",
+      "status": "candidate",
+      "source_visibility": "private"
+    },
     {
       "id": "resenamo-registry-453b913ec956",
       "app_id": "resenamo",
@@ -49,6 +60,94 @@
       "published_at": "2026-12-18T22:49:32+00:00",
       "status": "candidate",
       "source_visibility": "private"
+    },
+    {
+      "id": "storeamo-c022de733568",
+      "app_id": "storeamo",
+      "app_name": "StoreAMO",
+      "type": "release",
+      "title": "Nueva versión de StoreAMO",
+      "summary": "StoreAMO 0.4.3.89: progreso de instalación medido",
+      "published_at": "2026-12-18T22:41:31+00:00",
+      "status": "development",
+      "source_visibility": "public"
+    },
+    {
+      "id": "storeamo-3181da78ea46",
+      "app_id": "storeamo",
+      "app_name": "StoreAMO",
+      "type": "release",
+      "title": "Nueva versión de StoreAMO",
+      "summary": "StoreAMO 0.4.3.89: show measured install progress and a stage log",
+      "published_at": "2026-12-18T22:39:42+00:00",
+      "status": "development",
+      "source_visibility": "public"
+    },
+    {
+      "id": "storeamo-632b391f5265",
+      "app_id": "storeamo",
+      "app_name": "StoreAMO",
+      "type": "release",
+      "title": "Nueva versión de StoreAMO",
+      "summary": "StoreAMO 0.4.3.88: abrir ficha desde Buenas Nuevas",
+      "published_at": "2026-12-18T22:27:20+00:00",
+      "status": "development",
+      "source_visibility": "public"
+    },
+    {
+      "id": "storeamo-6d2443dbd3f9",
+      "app_id": "storeamo",
+      "app_name": "StoreAMO",
+      "type": "release",
+      "title": "Nueva versión de StoreAMO",
+      "summary": "prepare signed StoreAMO 0.4.3.88 update",
+      "published_at": "2026-12-18T22:24:19+00:00",
+      "status": "development",
+      "source_visibility": "public"
+    },
+    {
+      "id": "musicamo-bf81de5179aa",
+      "app_id": "musicamo",
+      "app_name": "MusicAMO",
+      "type": "activity",
+      "title": "Actividad reciente en MusicAMO",
+      "summary": "Declare Windows installer discovery contract for StoreAMO",
+      "published_at": "2026-11-26T10:09:08+00:00",
+      "status": "development",
+      "source_visibility": "public"
+    },
+    {
+      "id": "musicamo-7e9c8d1b14ce",
+      "app_id": "musicamo",
+      "app_name": "MusicAMO",
+      "type": "activity",
+      "title": "Actividad reciente en MusicAMO",
+      "summary": "Add MusicAMO Android development APK source and StoreAMO manifest",
+      "published_at": "2026-11-26T02:42:42+00:00",
+      "status": "development",
+      "source_visibility": "public"
+    },
+    {
+      "id": "musicamo-9bbfa4cf2b46",
+      "app_id": "musicamo",
+      "app_name": "MusicAMO",
+      "type": "release",
+      "title": "Nueva versión de MusicAMO",
+      "summary": "Document current release and reproducible build",
+      "published_at": "2026-11-26T02:32:58+00:00",
+      "status": "development",
+      "source_visibility": "public"
+    },
+    {
+      "id": "musicamo-0c4564d15034",
+      "app_id": "musicamo",
+      "app_name": "MusicAMO",
+      "type": "activity",
+      "title": "Actividad reciente en MusicAMO",
+      "summary": "Show persistent browser membership and prevent duplicate links",
+      "published_at": "2026-11-26T02:30:27+00:00",
+      "status": "development",
+      "source_visibility": "public"
     }
   ]
 }

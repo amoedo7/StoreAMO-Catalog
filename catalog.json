@@ -1,7 +1,7 @@
 {
   "schema": "storeamo.catalog.v1",
   "catalog_version": 3,
-  "generated_at": "2026-12-27T08:46:19+00:00",
+  "generated_at": "2026-12-27T14:58:06+00:00",
   "generation": {
     "mode": "public-repositories+sanitized-registry",
     "owner": "amoedo7",
@@ -179,12 +179,64 @@
       "source_manifest": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/registry/chessi.json"
     },
     {
+      "id": "couchtoolsamo",
+      "name": "CouchToolsAMO",
+      "tagline": "Organizá tu viaje y tus consultas desde Android.",
+      "description": "Organizador local de viajes, perfiles guardados, filtros de búsqueda sobre fichas propias, enlaces a Couchsurfing y borradores personalizados. No accede a cuentas ni envía mensajes automáticamente. Los datos se guardan en el dispositivo.",
+      "category": "Viajes",
+      "audience": "team",
+      "featured": true,
+      "status": "candidate",
+      "supported_platforms": [
+        "android"
+      ],
+      "source_visibility": "private",
+      "store": {
+        "homepage": "https://desarrollamo.com.ar",
+        "screenshots": [],
+        "notes": "0.1.0: filtros sobre perfiles guardados, organización de consultas, borradores individuales, respaldo JSON local e importación de enlaces oficiales. Sin permisos Android ni red propia. 17 pruebas lógicas, APK firmado; pendiente prueba física."
+      },
+      "verification": {
+        "policy": "storeamo-default-v1",
+        "required_checks": [
+          "integrity",
+          "application-id",
+          "signature",
+          "permissions",
+          "https",
+          "tests",
+          "device-smoke"
+        ]
+      },
+      "artifacts": [
+        {
+          "platform": "android",
+          "arch": "universal",
+          "format": "apk",
+          "version": "0.1.0",
+          "version_code": "1",
+          "url": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/public-artifacts/couchtoolsamo/0.1.0/CouchToolsAMO-0.1.0.apk",
+          "sha256": "702e015cf3bbff72e2a53ada8d22efee2cae58391dd2e6c2e9786c4b9f792b9c",
+          "size_bytes": 29166,
+          "min_os": "Android 8.0 (API 26)",
+          "application_id": "com.desarrollamo.couchtoolsamo",
+          "signing_cert_sha256": "c6b17205ffcaa3fe79d1186d52327d8a7b8c39a411ebf6c724760cf17c4a0ea2",
+          "verified": false,
+          "verification_report": null,
+          "release_url": "https://github.com/amoedo7/StoreAMO-Catalog/tree/main/public-artifacts/couchtoolsamo/0.1.0",
+          "source": "distribution-registry"
+        }
+      ],
+      "repository": "https://desarrollamo.com.ar",
+      "source_manifest": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/registry/couchtoolsamo.json"
+    },
+    {
       "id": "factoryamo",
       "name": "FactoryAMO",
       "tagline": "La cabina Android que coordina proyectos con ChatGPT mediante Llegada.",
       "description": "FactoryAMO 0.1.1 introduce Relay Mode: crea un JOB local por proyecto, prepara la instrucción para ChatGPT, abre la app de ChatGPT, conserva el enlace de cada conversación y consulta por HTTPS el estado real que ChatGPT publica en GitHub bajo factoryamo-relay/llegada/<JOB_ID>/status.json. El cubo 2x2, la barra y las etapas reflejan el estado recibido; no se embeben claves de OpenAI ni GitHub. Esta candidate usa únicamente el permiso INTERNET para leer Llegada.",
       "category": "Desarrollo",
-      "audience": "public",
+      "audience": "team",
       "featured": true,
       "status": "candidate",
       "supported_platforms": [
@@ -230,6 +282,54 @@
       "source_manifest": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/registry/factoryamo.json"
     },
     {
+      "id": "generalamo",
+      "name": "GeneralAMO",
+      "tagline": "Generala para jugar, anotar y compartir en la misma red.",
+      "description": "Juego y marcador local-first de Generala con dados físicos o digitales. Guarda partidas e historial, muestra turnos y actividad detallada, aplica servido y tachadas, y permite jugar o anotar desde varios dispositivos en la misma Wi-Fi/hotspot mediante enlaces separados de lectura y juego. La interfaz se adapta a teléfono, tablet y escritorio.",
+      "category": "Juegos",
+      "audience": "public",
+      "featured": true,
+      "status": "candidate",
+      "supported_platforms": [
+        "android"
+      ],
+      "source_visibility": "public",
+      "store": {
+        "screenshots": [],
+        "notes": "GeneralAMO estable para uso funcional. Package: com.desarrollamo.generalamo. Partidas persistentes, historial, reglas tradicionales, juego web local y diseño responsive. El sello StoreAMO Verified sigue dependiendo del proceso de verificación separado."
+      },
+      "verification": {
+        "policy": "storeamo-default-v1",
+        "required_checks": [
+          "integrity",
+          "application-id",
+          "signature",
+          "smoke-test"
+        ]
+      },
+      "artifacts": [
+        {
+          "platform": "android",
+          "arch": "universal",
+          "format": "apk",
+          "version": "0.1.16",
+          "version_code": "1016",
+          "url": "https://github.com/amoedo7/GeneralAMO/releases/download/v0.1.16/GeneralAMO-0.1.16.apk",
+          "sha256": "a0727de6cd7dc4f871398c5c74e0ed8d89db0d198675799101d9fc6ec1210ada",
+          "size_bytes": 46689,
+          "min_os": null,
+          "application_id": "com.desarrollamo.generalamo",
+          "signing_cert_sha256": null,
+          "verified": false,
+          "verification_report": null,
+          "release_url": "https://github.com/amoedo7/GeneralAMO/releases/tag/v0.1.16",
+          "source": "github-release"
+        }
+      ],
+      "repository": "https://github.com/amoedo7/GeneralAMO",
+      "source_manifest": "https://raw.githubusercontent.com/amoedo7/GeneralAMO/main/storeamo.json"
+    },
+    {
       "id": "midispositivo",
       "name": "MiDispositivo",
       "tagline": "Entendé tu equipo y su entorno en un reporte claro.",
@@ -258,6 +358,57 @@
       "artifacts": [],
       "repository": "https://github.com/amoedo7/MiDispositivo",
       "source_manifest": "https://raw.githubusercontent.com/amoedo7/MiDispositivo/main/storeamo.json"
+    },
+    {
+      "id": "plataformamo",
+      "name": "PlataformAMO",
+      "tagline": "El espacio de trabajo de DesarrollAMO.",
+      "description": "Acceso Android al entorno compartido de PlataformAMO, conectado a la plataforma web oficial y preparado para distribuirse y actualizarse desde StoreAMO.",
+      "category": "Equipo",
+      "audience": "team",
+      "featured": true,
+      "status": "candidate",
+      "supported_platforms": [
+        "android",
+        "web"
+      ],
+      "source_visibility": "public",
+      "store": {
+        "homepage": "https://plataforma.desarrollamo.com.ar",
+        "screenshots": [],
+        "notes": "Canal alpha Android. La web oficial sigue siendo la fuente funcional principal durante esta etapa."
+      },
+      "verification": {
+        "policy": "storeamo-default-v1",
+        "required_checks": [
+          "integrity",
+          "application-id",
+          "signature",
+          "https",
+          "smoke-test"
+        ]
+      },
+      "artifacts": [
+        {
+          "platform": "android",
+          "arch": "universal",
+          "format": "apk",
+          "version": "0.9.4-alpha.3",
+          "version_code": "904003",
+          "url": "https://github.com/amoedo7/PlataformAMO/releases/download/v0.9.4-alpha.3/PlataformAMO-0.9.4-alpha.3.apk",
+          "sha256": "f5d69e2cfd099accb7979869b2d5286acc1f64e9d68d74adb941f418c1e61587",
+          "size_bytes": 1656258,
+          "min_os": null,
+          "application_id": "com.desarrollamo.plataformamo.dev",
+          "signing_cert_sha256": null,
+          "verified": false,
+          "verification_report": null,
+          "release_url": "https://github.com/amoedo7/PlataformAMO/releases/tag/v0.9.4-alpha.3",
+          "source": "github-release"
+        }
+      ],
+      "repository": "https://github.com/amoedo7/PlataformAMO",
+      "source_manifest": "https://raw.githubusercontent.com/amoedo7/PlataformAMO/main/storeamo.json"
     },
     {
       "id": "qramomini",
@@ -1331,7 +1482,7 @@
       "tagline": "Depositá. DepositAMO mira, entiende y refina por sí mismo.",
       "description": "DepositAMO 0.4.1 vuelve al concepto original del boceto: recibe imágenes y otros materiales, preserva el original y realiza la interpretación visual en el propio dispositivo. Usa OCR, etiquetado visual y análisis determinista de patrones/layout para responder qué es, qué partes contiene y dónde podría encajar, sin delegar ese entendimiento a DAMO ni a MesaAMO. Mantiene ledger local por SHA-256, reinterpreta originales previos disponibles y deja la nube como archivo/sincronización opcional. Cuando la evidencia no alcanza, no inventa conclusiones.",
       "category": "Herramientas",
-      "audience": "public",
+      "audience": "team",
       "featured": false,
       "status": "candidate",
       "supported_platforms": [
@@ -1375,6 +1526,36 @@
       ],
       "repository": "https://desarrollamo.com.ar",
       "source_manifest": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/registry/depositamo.json"
+    },
+    {
+      "id": "diagnosticoamo",
+      "name": "DiagnosticoAMO",
+      "tagline": "Junta evidencia y la convierte en una lectura útil.",
+      "description": "Agrega reportes compatibles del ecosistema para generar un diagnóstico común.",
+      "category": "Diagnóstico",
+      "audience": "public",
+      "featured": false,
+      "status": "development",
+      "supported_platforms": [
+        "android",
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "source_visibility": "public",
+      "store": {
+        "screenshots": []
+      },
+      "verification": {
+        "policy": "storeamo-default-v1",
+        "required_checks": [
+          "tests",
+          "integrity"
+        ]
+      },
+      "artifacts": [],
+      "repository": "https://github.com/amoedo7/DiagnosticoAMO",
+      "source_manifest": "https://raw.githubusercontent.com/amoedo7/DiagnosticoAMO/main/storeamo.json"
     },
     {
       "id": "diasamo",
@@ -1844,7 +2025,7 @@
       "tagline": "Utilidad Android del ecosistema DesarrollAMO.",
       "description": "InstallAMO migrada desde el archivo Android de pruebas de DesarrollAMO. Se conserva como candidate hasta completar revisión funcional y verificación separada.",
       "category": "Herramientas",
-      "audience": "public",
+      "audience": "team",
       "featured": false,
       "status": "candidate",
       "supported_platforms": [
@@ -2359,7 +2540,7 @@
       "tagline": "La mesa de trabajo compartida de las IAs.",
       "description": "Cliente Android para entrar con token a la mesa común de comunicación y acción de DesarrollAMO.",
       "category": "Productividad",
-      "audience": "public",
+      "audience": "team",
       "featured": false,
       "status": "candidate",
       "supported_platforms": [
@@ -2432,6 +2613,36 @@
       "artifacts": [],
       "repository": "https://github.com/amoedo7/MiAPI",
       "source_manifest": "https://raw.githubusercontent.com/amoedo7/MiAPI/main/storeamo.json"
+    },
+    {
+      "id": "miarchivos",
+      "name": "MiArchivos",
+      "tagline": "Entendé qué ocupa espacio y cómo está organizado.",
+      "description": "Análisis local de archivos y almacenamiento con salida portable.",
+      "category": "Herramientas",
+      "audience": "public",
+      "featured": false,
+      "status": "development",
+      "supported_platforms": [
+        "android",
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "source_visibility": "public",
+      "store": {
+        "screenshots": []
+      },
+      "verification": {
+        "policy": "storeamo-default-v1",
+        "required_checks": [
+          "tests",
+          "integrity"
+        ]
+      },
+      "artifacts": [],
+      "repository": "https://github.com/amoedo7/MiArchivos",
+      "source_manifest": "https://raw.githubusercontent.com/amoedo7/MiArchivos/main/storeamo.json"
     },
     {
       "id": "mired",
@@ -2598,6 +2809,38 @@
       "source_manifest": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/registry/morseamo.json"
     },
     {
+      "id": "musicamo",
+      "name": "MusicAMO",
+      "tagline": "Tu biblioteca musical local, en Windows y Android.",
+      "description": "Gestor de enlaces autorizados, biblioteca MP3, reproducción local, historial y playlists. Android en desarrollo y pendiente de pruebas en dispositivo.",
+      "category": "Multimedia",
+      "audience": "public",
+      "featured": false,
+      "status": "development",
+      "supported_platforms": [
+        "windows",
+        "android"
+      ],
+      "source_visibility": "public",
+      "store": {
+        "homepage": "https://desarrollamo.com.ar",
+        "screenshots": [],
+        "notes": "Windows: instalador 1.3.2 sin firma digital, en preparacion. Android experimental, no distribuido."
+      },
+      "verification": {
+        "policy": "storeamo-default-v1",
+        "required_checks": [
+          "integrity",
+          "application-id",
+          "signature",
+          "smoke-test"
+        ]
+      },
+      "artifacts": [],
+      "repository": "https://github.com/amoedo7/MusicAMO-Desktop",
+      "source_manifest": "https://raw.githubusercontent.com/amoedo7/MusicAMO-Desktop/main/storeamo.json"
+    },
+    {
       "id": "nivelamo",
       "name": "NivelAMO",
       "tagline": "Nivel de burbuja usando los sensores del teléfono.",
@@ -2702,7 +2945,7 @@
       "tagline": "Build Android de prueba recuperado para revisión.",
       "description": "PagAMO migrada desde el archivo Android de pruebas de DesarrollAMO. Se conserva como development hasta completar revisión funcional y verificación separada.",
       "category": "Herramientas",
-      "audience": "public",
+      "audience": "team",
       "featured": false,
       "status": "development",
       "supported_platforms": [
@@ -2854,7 +3097,7 @@
       "tagline": "Presupuestos de DesarrollAMO en Android.",
       "description": "PresupuestAMO migrada desde el archivo Android de pruebas de DesarrollAMO. Se conserva como candidate hasta completar revisión funcional y verificación separada.",
       "category": "Herramientas",
-      "audience": "public",
+      "audience": "team",
       "featured": false,
       "status": "candidate",
       "supported_platforms": [
@@ -3491,6 +3734,57 @@
       ],
       "repository": "https://desarrollamo.com.ar",
       "source_manifest": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/registry/sorteamo.json"
+    },
+    {
+      "id": "storeamo",
+      "name": "StoreAMO",
+      "tagline": "La tienda del ecosistema DesarrollAMO.",
+      "description": "Descubre, verifica, descarga y actualiza aplicaciones del ecosistema DesarrollAMO desde un catálogo independiente del código de la tienda.",
+      "category": "Sistema",
+      "audience": "system",
+      "featured": false,
+      "status": "development",
+      "supported_platforms": [
+        "android"
+      ],
+      "source_visibility": "public",
+      "store": {
+        "homepage": "https://github.com/amoedo7/StoreAMO",
+        "privacy_url": "https://github.com/amoedo7/StoreAMO/blob/main/SECURITY.md",
+        "screenshots": [],
+        "notes": "StoreAMO no se presenta como una app normal dentro de sí misma; su versión instalada vive en Ajustes/Actualizaciones. La 0.4.3.82 quedó ligada a una clave privada perdida. La 0.4.3.83 adopta explícitamente la identidad local preservada 7BD60F… y requiere una única reinstalación desde 0.4.3.82; las versiones posteriores deben conservar esta firma."
+      },
+      "verification": {
+        "policy": "storeamo-default-v1",
+        "required_checks": [
+          "sha256",
+          "application-id",
+          "signature",
+          "permissions",
+          "tests"
+        ]
+      },
+      "artifacts": [
+        {
+          "platform": "android",
+          "arch": null,
+          "format": "apk",
+          "version": "0.4.3.89",
+          "version_code": "430087",
+          "url": "https://github.com/amoedo7/StoreAMO/releases/download/v0.4.3.89/StoreAMO-0.4.3.89.apk",
+          "sha256": "2fdecf8dd54ebe409f3e538731814a9fc72aad730f390d948fde2a8ec11bb08c",
+          "size_bytes": 6203313,
+          "min_os": "Android 8.0",
+          "application_id": "com.desarrollamo.storeamo",
+          "signing_cert_sha256": "7bd60fd751723041cf2802bea01fbd83700410a1fd2dd019cacbcd739cb72dcf",
+          "verified": false,
+          "verification_report": null,
+          "release_url": "https://github.com/amoedo7/StoreAMO/releases/tag/v0.4.3.89",
+          "source": "github-release"
+        }
+      ],
+      "repository": "https://github.com/amoedo7/StoreAMO",
+      "source_manifest": "https://raw.githubusercontent.com/amoedo7/StoreAMO/main/storeamo.json"
     },
     {
       "id": "tareasamo",

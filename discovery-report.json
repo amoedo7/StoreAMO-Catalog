@@ -1,10 +1,10 @@
 {
   "schema": "storeamo.discovery.report.v2",
-  "generated_at": "2026-12-27T08:46:19+00:00",
+  "generated_at": "2026-12-27T14:58:06+00:00",
   "owner": "amoedo7",
-  "apps_discovered": 80,
-  "public_repository_entries": 50,
-  "private_registry_entries": 30,
+  "apps_discovered": 87,
+  "public_repository_entries": 56,
+  "private_registry_entries": 31,
   "warnings": [],
   "errors": []
 }
