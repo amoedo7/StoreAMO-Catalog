@@ -1,19 +1,19 @@
 {
   "schema": "storeamo.news.v1",
-  "generated_at": "2026-12-27T15:45:07.727382+00:00",
+  "generated_at": "2026-12-27T16:04:11.861075+00:00",
   "privacy": {
     "public_repositories": "recent public commit summaries",
     "private_repositories": "sanitized registry activity only"
   },
   "items": [
     {
-      "id": "escuchamo-registry-1f925e481f88",
+      "id": "escuchamo-registry-ef79db59854c",
       "app_id": "escuchamo",
       "app_name": "EscuchAMO",
       "type": "candidate",
       "title": "EscuchAMO avanza como candidate",
       "summary": "Se actualizó su información pública de distribución o verificación.",
-      "published_at": "2026-12-27T15:44:32+00:00",
+      "published_at": "2026-12-27T16:03:23+00:00",
       "status": "candidate",
       "source_visibility": "private"
     },
