@@ -1,0 +1,57 @@
+{
+  "schema": "storeamo.app.v1",
+  "id": "couchtoolsamo",
+  "name": "CouchToolsAMO",
+  "tagline": "Organizá tu viaje y tus consultas desde Android.",
+  "description": "Organizador local de viajes, perfiles guardados, filtros de búsqueda sobre fichas propias, enlaces a Couchsurfing y borradores personalizados. No accede a cuentas ni envía mensajes automáticamente. Los datos se guardan en el dispositivo.",
+  "category": "Viajes",
+  "audience": "team",
+  "featured": true,
+  "status": "candidate",
+  "supported_platforms": [
+    "android"
+  ],
+  "source": {
+    "visibility": "private"
+  },
+  "distribution": {
+    "repository": "amoedo7/StoreAMO-Catalog",
+    "mode": "direct-artifacts"
+  },
+  "store": {
+    "homepage": "https://desarrollamo.com.ar",
+    "screenshots": [],
+    "notes": "0.1.0: filtros sobre perfiles guardados, organización de consultas, borradores individuales, respaldo JSON local e importación de enlaces oficiales. Sin permisos Android ni red propia. 17 pruebas lógicas, APK firmado; pendiente prueba física."
+  },
+  "artifacts": [
+    {
+      "platform": "android",
+      "arch": "universal",
+      "format": "apk",
+      "version": "0.1.0",
+      "version_code": "1",
+      "url": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/public-artifacts/couchtoolsamo/0.1.0/CouchToolsAMO-0.1.0.apk",
+      "sha256": "702e015cf3bbff72e2a53ada8d22efee2cae58391dd2e6c2e9786c4b9f792b9c",
+      "size_bytes": 29166,
+      "min_os": "Android 8.0 (API 26)",
+      "application_id": "com.desarrollamo.couchtoolsamo",
+      "signing_cert_sha256": "c6b17205ffcaa3fe79d1186d52327d8a7b8c39a411ebf6c724760cf17c4a0ea2",
+      "verified": false,
+      "verification_report": null,
+      "release_url": "https://github.com/amoedo7/StoreAMO-Catalog/tree/main/public-artifacts/couchtoolsamo/0.1.0",
+      "source": "distribution-registry"
+    }
+  ],
+  "verification": {
+    "policy": "storeamo-default-v1",
+    "required_checks": [
+      "integrity",
+      "application-id",
+      "signature",
+      "permissions",
+      "https",
+      "tests",
+      "device-smoke"
+    ]
+  }
+}
