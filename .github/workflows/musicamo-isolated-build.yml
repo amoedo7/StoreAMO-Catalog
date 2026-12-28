@@ -1,0 +1,50 @@
+name: MusicAMO isolated build
+on:
+  push:
+    branches: [musicamo-build-20261228]
+    paths:
+      - 'factoryamo-builds/MusicAMO/**'
+      - '.github/workflows/musicamo-isolated-build.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  android:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+      - name: Track metadata tests
+        run: |
+          cd factoryamo-builds/MusicAMO
+          mkdir -p /tmp/musicamo-tests
+          javac -d /tmp/musicamo-tests app/src/main/java/com/desarrollamo/musicamo/Track.java tests/TrackTest.java
+          java -cp /tmp/musicamo-tests com.desarrollamo.musicamo.TrackTest
+          python3 -c 'import xml.etree.ElementTree as E; r=E.parse("app/src/main/AndroidManifest.xml"); assert "android.permission.INTERNET" not in open("app/src/main/AndroidManifest.xml").read()'
+      - name: Compile candidate APK
+        run: gradle --no-daemon -p factoryamo-builds/MusicAMO assembleDebug
+      - name: Check manifest and signing
+        run: |
+          cd factoryamo-builds/MusicAMO
+          APK=app/build/outputs/apk/debug/app-debug.apk
+          BT="$(find "$ANDROID_HOME/build-tools" -maxdepth 1 -mindepth 1 -type d | sort -V | tail -1)"
+          "$BT/aapt" dump badging "$APK" | tee /tmp/musicamo-badging.txt
+          grep -F "package: name='com.desarrollamo.musicamo'" /tmp/musicamo-badging.txt
+          "$BT/apksigner" verify --print-certs "$APK" | tee /tmp/musicamo-signature.txt
+          sha256sum "$APK" | tee /tmp/musicamo-sha256.txt
+          cp "$APK" MusicAMO-0.1.0-debug.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MusicAMO-candidate
+          path: |
+            factoryamo-builds/MusicAMO/MusicAMO-0.1.0-debug.apk
+            /tmp/musicamo-badging.txt
+            /tmp/musicamo-signature.txt
+            /tmp/musicamo-sha256.txt
