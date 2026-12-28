@@ -2,18 +2,19 @@
   "schema": "storeamo.app.v1",
   "id": "musicamo",
   "name": "MusicAMO",
-  "tagline": "Tu música, sin conexión",
-  "description": "Reproductor Android local: biblioteca Music/Viaje AMO o carpeta seleccionada, géneros, búsqueda, favoritos, cola, aleatorio, repetición y reproducción multimedia en segundo plano. Sin permiso de Internet ni pistas incluidas.",
+  "tagline": "Tu biblioteca musical local, en Windows y Android.",
+  "description": "Biblioteca musical local para Windows y Android. Windows conserva su gestor de enlaces autorizados, historial y playlists; la nueva candidata Android es un reproductor offline con géneros, búsqueda, favoritos, listas y controles multimedia, sin permiso de Internet.",
   "category": "Multimedia",
-  "audience": "team",
+  "audience": "public",
   "featured": false,
   "status": "candidate",
   "supported_platforms": [
+    "windows",
     "android"
   ],
   "source": {
     "visibility": "public",
-    "repository": "amoedo7/StoreAMO-Catalog"
+    "repository": "amoedo7/MusicAMO-Desktop"
   },
   "distribution": {
     "repository": "amoedo7/StoreAMO-Catalog",
@@ -22,7 +23,7 @@
   "store": {
     "homepage": "https://desarrollamo.com.ar",
     "screenshots": [],
-    "notes": "0.1.0 candidata de viaje: compilación y pruebas de metadatos correctas; prueba física pendiente. APK con firma debug de CI: la continuidad de firma de futuras versiones no está garantizada; podría requerir desinstalación/reinstalación. Los archivos de música de la carpeta compartida no forman parte del APK."
+    "notes": "Windows: instalador 1.3.2 sin firma digital, en preparación (sin cambios). Android 0.1.0 candidata offline: compilada y verificada por CI, prueba física pendiente. Firma debug de CI; futuras versiones podrían requerir reinstalación. La fuente offline está en la rama musicamo-build-20261228 de StoreAMO-Catalog; el Android experimental previo permanece intacto."
   },
   "verification": {
     "policy": "storeamo-default-v1",
@@ -54,5 +55,19 @@
       "release_url": "https://github.com/amoedo7/StoreAMO-Catalog/actions/runs/52289972612",
       "source": "distribution-registry"
     }
-  ]
+  ],
+  "release": {
+    "repo": "amoedo7/MusicAMO-Desktop",
+    "assets": [
+      {
+        "format": "exe",
+        "pattern": "^installerMusicamo\\.exe$",
+        "arch": "x64",
+        "platform": "windows"
+      }
+    ],
+    "provider": "github",
+    "channel": "stable",
+    "tag_pattern": "^v\\d+\\.\\d+\\.\\d+$"
+  }
 }
