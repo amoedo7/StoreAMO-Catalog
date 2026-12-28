@@ -1,0 +1,39 @@
+package com.desarrollamo.musicamo;
+import android.app.*;import android.content.*;import android.media.*;import android.media.session.*;import android.os.*;import android.net.Uri;import java.util.*;
+public class PlayerService extends Service {
+ public static PlayerService instance;
+ public static final String START="musicamo.START",TOGGLE="musicamo.TOGGLE",NEXT="musicamo.NEXT",PREV="musicamo.PREV",STOP="musicamo.STOP";
+ private final ArrayList<String> uris=new ArrayList<>(),titles=new ArrayList<>(),artists=new ArrayList<>();
+ private MediaPlayer player;private MediaSession session;private AudioManager audio;private AudioFocusRequest focus;private boolean prepared,preparing;
+ public int index=-1;public boolean repeat;public String error="";private BroadcastReceiver noisy;
+ @Override public void onCreate(){super.onCreate();instance=this;audio=(AudioManager)getSystemService(AUDIO_SERVICE);
+  getSystemService(NotificationManager.class).createNotificationChannel(new NotificationChannel("music","MusicAMO",NotificationManager.IMPORTANCE_LOW));
+  session=new MediaSession(this,"MusicAMO");session.setCallback(new MediaSession.Callback(){public void onPlay(){resume();}public void onPause(){pause();}public void onSkipToNext(){next();}public void onSkipToPrevious(){previous();}public void onSeekTo(long p){seek((int)p);}public void onStop(){stopSelf();}});session.setActive(true);
+  AudioAttributes attrs=new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_MUSIC).build();
+  focus=new AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN).setAudioAttributes(attrs).setOnAudioFocusChangeListener(c->{if(c==AudioManager.AUDIOFOCUS_LOSS||c==AudioManager.AUDIOFOCUS_LOSS_TRANSIENT)pause();else if(c==AudioManager.AUDIOFOCUS_LOSS_TRANSIENT_CAN_DUCK&&player!=null)player.setVolume(.2f,.2f);else if(c==AudioManager.AUDIOFOCUS_GAIN&&player!=null)player.setVolume(1,1);}).build();
+  noisy=new BroadcastReceiver(){public void onReceive(Context c,Intent i){pause();}};IntentFilter f=new IntentFilter(AudioManager.ACTION_AUDIO_BECOMING_NOISY);if(Build.VERSION.SDK_INT>=33)registerReceiver(noisy,f,Context.RECEIVER_NOT_EXPORTED);else registerReceiver(noisy,f);
+ }
+ public IBinder onBind(Intent i){return null;}
+ public int onStartCommand(Intent i,int flags,int id){if(i==null){stopSelf();return START_NOT_STICKY;}String a=i.getAction();
+  if(START.equals(a)){ArrayList<String> u=i.getStringArrayListExtra("uris"),t=i.getStringArrayListExtra("titles"),r=i.getStringArrayListExtra("artists");if(u==null||u.isEmpty()||t==null||r==null||u.size()!=t.size()||u.size()!=r.size()){stopSelf();return START_NOT_STICKY;}uris.clear();titles.clear();artists.clear();uris.addAll(u);titles.addAll(t);artists.addAll(r);repeat=i.getBooleanExtra("repeat",false);index=Math.max(0,Math.min(i.getIntExtra("index",0),uris.size()-1));startForeground(21,notification());load(i.getIntExtra("position",0));}
+  else if(TOGGLE.equals(a))toggle();else if(NEXT.equals(a))next();else if(PREV.equals(a))previous();else if(STOP.equals(a))stopSelf();return START_NOT_STICKY;}
+ private void load(int pos){releasePlayer();if(index<0||index>=uris.size())return;error="";preparing=true;try{player=new MediaPlayer();player.setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).setContentType(AudioAttributes.CONTENT_TYPE_MUSIC).build());player.setWakeMode(this,PowerManager.PARTIAL_WAKE_LOCK);String u=uris.get(index);if(u.startsWith("content:"))player.setDataSource(this,Uri.parse(u));else player.setDataSource(u);player.setOnPreparedListener(p->{prepared=true;preparing=false;if(pos>0)p.seekTo(Math.min(pos,p.getDuration()));if(audio.requestAudioFocus(focus)==AudioManager.AUDIOFOCUS_REQUEST_GRANTED)p.start();update();});player.setOnCompletionListener(p->{if(index+1<uris.size()){index++;load(0);}else if(repeat){index=0;load(0);}else{persist();update();}});player.setOnErrorListener((p,w,e)->{error="No se pudo reproducir esta pista";prepared=false;preparing=false;update();return true;});player.prepareAsync();update();}catch(Exception e){error="Audio no accesible: "+e.getClass().getSimpleName();prepared=false;preparing=false;update();}}
+ public boolean isPlaying(){try{return prepared&&player!=null&&player.isPlaying();}catch(Exception e){return false;}}
+ public int position(){try{return prepared?player.getCurrentPosition():0;}catch(Exception e){return 0;}}
+ public int duration(){try{return prepared?player.getDuration():0;}catch(Exception e){return 0;}}
+ public String title(){return index>=0&&index<titles.size()?titles.get(index):"Elegí una canción";}
+ public String artist(){return index>=0&&index<artists.size()?artists.get(index):"";}
+ public String currentUri(){return index>=0&&index<uris.size()?uris.get(index):"";}
+ public void toggle(){if(isPlaying())pause();else resume();}
+ public void pause(){if(isPlaying())player.pause();persist();update();}
+ public void resume(){if(prepared&&player!=null){if(audio.requestAudioFocus(focus)==AudioManager.AUDIOFOCUS_REQUEST_GRANTED)player.start();update();}else if(index>=0&&!preparing)load(0);}
+ public void seek(int p){if(prepared&&player!=null){player.seekTo(Math.max(0,Math.min(p,duration())));persist();update();}}
+ public void next(){if(index+1<uris.size()){index++;load(0);}else if(repeat&&!uris.isEmpty()){index=0;load(0);}}
+ public void previous(){if(position()>3000){seek(0);return;}if(index>0){index--;load(0);}else seek(0);}
+ public void persist(){if(index>=0)getSharedPreferences("music",MODE_PRIVATE).edit().putString("last",currentUri()).putInt("pos",position()).apply();}
+ private void releasePlayer(){if(player!=null){try{player.release();}catch(Exception ignored){}player=null;}prepared=false;preparing=false;}
+ private PendingIntent action(String a,int id){return PendingIntent.getService(this,id,new Intent(this,PlayerService.class).setAction(a),PendingIntent.FLAG_UPDATE_CURRENT|PendingIntent.FLAG_IMMUTABLE);}
+ private Notification notification(){PendingIntent open=PendingIntent.getActivity(this,0,new Intent(this,MainActivity.class),PendingIntent.FLAG_UPDATE_CURRENT|PendingIntent.FLAG_IMMUTABLE);return new Notification.Builder(this,"music").setContentTitle(title()).setContentText(error.isEmpty()?artist():error).setSmallIcon(R.drawable.musicamo_icon).setContentIntent(open).setOnlyAlertOnce(true).setOngoing(isPlaying()).addAction(android.R.drawable.ic_media_previous,"Anterior",action(PREV,1)).addAction(isPlaying()?android.R.drawable.ic_media_pause:android.R.drawable.ic_media_play,isPlaying()?"Pausar":"Reproducir",action(TOGGLE,2)).addAction(android.R.drawable.ic_media_next,"Siguiente",action(NEXT,3)).addAction(android.R.drawable.ic_menu_close_clear_cancel,"Detener",action(STOP,4)).setStyle(new Notification.MediaStyle().setMediaSession(session.getSessionToken()).setShowActionsInCompactView(0,1,2)).build();}
+ private void update(){if(session==null)return;session.setMetadata(new MediaMetadata.Builder().putString(MediaMetadata.METADATA_KEY_TITLE,title()).putString(MediaMetadata.METADATA_KEY_ARTIST,artist()).putLong(MediaMetadata.METADATA_KEY_DURATION,duration()).build());session.setPlaybackState(new PlaybackState.Builder().setActions(PlaybackState.ACTION_PLAY|PlaybackState.ACTION_PAUSE|PlaybackState.ACTION_PLAY_PAUSE|PlaybackState.ACTION_SKIP_TO_NEXT|PlaybackState.ACTION_SKIP_TO_PREVIOUS|PlaybackState.ACTION_SEEK_TO|PlaybackState.ACTION_STOP).setState(isPlaying()?PlaybackState.STATE_PLAYING:preparing?PlaybackState.STATE_BUFFERING:PlaybackState.STATE_PAUSED,position(),isPlaying()?1f:0f).build());getSystemService(NotificationManager.class).notify(21,notification());}
+ public void onDestroy(){persist();releasePlayer();if(focus!=null)audio.abandonAudioFocusRequest(focus);if(noisy!=null)unregisterReceiver(noisy);if(session!=null)session.release();instance=null;super.onDestroy();}
+}
