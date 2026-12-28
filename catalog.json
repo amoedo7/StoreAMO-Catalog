@@ -1,7 +1,7 @@
 {
   "schema": "storeamo.catalog.v1",
   "catalog_version": 3,
-  "generated_at": "2026-12-28T12:02:42+00:00",
+  "generated_at": "2026-12-28T17:12:02+00:00",
   "generation": {
     "mode": "public-repositories+sanitized-registry",
     "owner": "amoedo7",
@@ -20,7 +20,7 @@
       "id": "aprobamo",
       "name": "AprobAMO",
       "tagline": "Tu bandeja de decisiones de DesarrollAMO.",
-      "description": "Cliente Android de MesaIAMO para consultar solicitudes, revisar su alcance y registrar decisiones. Aprobar todo solo incluye acciones internas elegibles de la vista previa. No sustituye confirmaciones nativas de otros proveedores.",
+      "description": "Cliente Android de MesaIAMO para consultar solicitudes, revisar su alcance y registrar decisiones. Selección individual o múltiple solo para acciones internas elegibles sin costo, con vista previa y confirmación. No ejecuta envíos externos ni sustituye confirmaciones nativas.",
       "category": "Productividad",
       "audience": "team",
       "featured": true,
@@ -32,7 +32,7 @@
       "store": {
         "homepage": "https://desarrollamo.com.ar",
         "screenshots": [],
-        "notes": "0.1.2: bandeja rediseñada, pestañas Pendientes e Historial, tarjetas compactas, detalles bajo demanda, estado de conexión y Copiar para IA sin claves ni contenido. Capturas de bandeja, diálogo de credenciales protegido. Actualización sin desinstalar, firma estable. 0.1.0/0.1.1 comprobadas en Android; falta validar nueva interfaz en teléfono."
+        "notes": "0.1.3: check por solicitud elegible, Seleccionar todo, Quitar selección y Aprobar seleccionadas. Comprueba revisión y hash de cada solicitud con la vista previa del servidor. Selección local probada, 24 pruebas del servidor pasaron, APK firmado con la misma identidad. Falta prueba física de esta versión. No habilita envíos externos."
       },
       "verification": {
         "policy": "storeamo-default-v1",
@@ -51,17 +51,17 @@
           "platform": "android",
           "arch": "universal",
           "format": "apk",
-          "version": "0.1.2",
-          "version_code": "3",
-          "url": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/public-artifacts/aprobamo/0.1.2/AprobAMO-0.1.2.apk",
-          "sha256": "5614af0954b3251b69aa18c8e44293def928d44574fbd6ec16b2e6608fe0f568",
-          "size_bytes": 29263,
+          "version": "0.1.3",
+          "version_code": "4",
+          "url": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/public-artifacts/aprobamo/0.1.3/AprobAMO-0.1.3.apk",
+          "sha256": "a904eb80d11b97aa314c9bae149502bbe570f7469001bb044d3f34ed13203116",
+          "size_bytes": 33195,
           "min_os": "Android 8.0 (API 26)",
           "application_id": "com.desarrollamo.aprobamo",
           "signing_cert_sha256": "997c7f3be64abead4a34dd25acf8125a6b237fb4d1399d7b8ce59666af17322a",
           "verified": false,
           "verification_report": null,
-          "release_url": "https://github.com/amoedo7/StoreAMO-Catalog/tree/main/public-artifacts/aprobamo/0.1.2",
+          "release_url": "https://github.com/amoedo7/StoreAMO-Catalog/tree/main/public-artifacts/aprobamo/0.1.3",
           "source": "distribution-registry"
         }
       ],
