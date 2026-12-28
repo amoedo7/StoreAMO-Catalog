@@ -1,7 +1,7 @@
 {
   "schema": "storeamo.catalog.v1",
   "catalog_version": 3,
-  "generated_at": "2026-12-28T08:03:02+00:00",
+  "generated_at": "2026-12-28T12:01:22+00:00",
   "generation": {
     "mode": "public-repositories+sanitized-registry",
     "owner": "amoedo7",
@@ -2863,21 +2863,20 @@
     {
       "id": "musicamo",
       "name": "MusicAMO",
-      "tagline": "Tu biblioteca musical local, en Windows y Android.",
-      "description": "Gestor de enlaces autorizados, biblioteca MP3, reproducción local, historial y playlists. Android en desarrollo y pendiente de pruebas en dispositivo.",
+      "tagline": "Tu música, sin conexión",
+      "description": "Reproductor Android local: biblioteca Music/Viaje AMO o carpeta seleccionada, géneros, búsqueda, favoritos, cola, aleatorio, repetición y reproducción multimedia en segundo plano. Sin permiso de Internet ni pistas incluidas.",
       "category": "Multimedia",
-      "audience": "public",
+      "audience": "team",
       "featured": false,
-      "status": "development",
+      "status": "candidate",
       "supported_platforms": [
-        "windows",
         "android"
       ],
       "source_visibility": "public",
       "store": {
         "homepage": "https://desarrollamo.com.ar",
         "screenshots": [],
-        "notes": "Windows: instalador 1.3.2 sin firma digital, en preparacion. Android experimental, no distribuido."
+        "notes": "0.1.0 candidata de viaje: compilación y pruebas de metadatos correctas; prueba física pendiente. APK con firma debug de CI: la continuidad de firma de futuras versiones no está garantizada; podría requerir desinstalación/reinstalación. Los archivos de música de la carpeta compartida no forman parte del APK."
       },
       "verification": {
         "policy": "storeamo-default-v1",
@@ -2885,12 +2884,33 @@
           "integrity",
           "application-id",
           "signature",
-          "smoke-test"
+          "permissions",
+          "tests",
+          "https",
+          "device-smoke"
         ]
       },
-      "artifacts": [],
-      "repository": "https://github.com/amoedo7/MusicAMO-Desktop",
-      "source_manifest": "https://raw.githubusercontent.com/amoedo7/MusicAMO-Desktop/main/storeamo.json"
+      "artifacts": [
+        {
+          "platform": "android",
+          "arch": "universal",
+          "format": "apk",
+          "version": "0.1.0",
+          "version_code": "1",
+          "url": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/public-artifacts/musicamo/0.1.0/MusicAMO-0.1.0-debug.apk",
+          "sha256": "68cb8cc25e93c0ccc0d22de2e3d5df88d590c8f2055d65df99caf46c6aae4e40",
+          "size_bytes": 29317,
+          "min_os": "Android 8.0 (API 26)",
+          "application_id": "com.desarrollamo.musicamo",
+          "signing_cert_sha256": "14e6e39c1b010b32b1257c2b894ff8476eed50ee1ca45babe26d257fd776822b",
+          "verified": false,
+          "verification_report": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/verification-reports/musicamo-v0.1.0.json",
+          "release_url": "https://github.com/amoedo7/StoreAMO-Catalog/actions/runs/52289972612",
+          "source": "distribution-registry"
+        }
+      ],
+      "repository": "amoedo7/StoreAMO-Catalog",
+      "source_manifest": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/registry/musicamo.json"
     },
     {
       "id": "nivelamo",

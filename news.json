@@ -1,6 +1,6 @@
 {
   "schema": "storeamo.news.v1",
-  "generated_at": "2026-12-28T08:03:29.534393+00:00",
+  "generated_at": "2026-12-28T12:01:48.281251+00:00",
   "privacy": {
     "public_repositories": "recent public commit summaries",
     "private_repositories": "sanitized registry activity only"
@@ -113,50 +113,6 @@
       "title": "Nueva versión de StoreAMO",
       "summary": "prepare signed StoreAMO 0.4.3.88 update",
       "published_at": "2026-12-18T22:24:19+00:00",
-      "status": "development",
-      "source_visibility": "public"
-    },
-    {
-      "id": "musicamo-bf81de5179aa",
-      "app_id": "musicamo",
-      "app_name": "MusicAMO",
-      "type": "activity",
-      "title": "Actividad reciente en MusicAMO",
-      "summary": "Declare Windows installer discovery contract for StoreAMO",
-      "published_at": "2026-11-26T10:09:08+00:00",
-      "status": "development",
-      "source_visibility": "public"
-    },
-    {
-      "id": "musicamo-7e9c8d1b14ce",
-      "app_id": "musicamo",
-      "app_name": "MusicAMO",
-      "type": "activity",
-      "title": "Actividad reciente en MusicAMO",
-      "summary": "Add MusicAMO Android development APK source and StoreAMO manifest",
-      "published_at": "2026-11-26T02:42:42+00:00",
-      "status": "development",
-      "source_visibility": "public"
-    },
-    {
-      "id": "musicamo-9bbfa4cf2b46",
-      "app_id": "musicamo",
-      "app_name": "MusicAMO",
-      "type": "release",
-      "title": "Nueva versión de MusicAMO",
-      "summary": "Document current release and reproducible build",
-      "published_at": "2026-11-26T02:32:58+00:00",
-      "status": "development",
-      "source_visibility": "public"
-    },
-    {
-      "id": "musicamo-0c4564d15034",
-      "app_id": "musicamo",
-      "app_name": "MusicAMO",
-      "type": "activity",
-      "title": "Actividad reciente en MusicAMO",
-      "summary": "Show persistent browser membership and prevent duplicate links",
-      "published_at": "2026-11-26T02:30:27+00:00",
       "status": "development",
       "source_visibility": "public"
     }
