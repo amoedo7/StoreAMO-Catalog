@@ -1,0 +1,58 @@
+{
+  "schema": "storeamo.app.v1",
+  "id": "musicamo",
+  "name": "MusicAMO",
+  "tagline": "Tu música, sin conexión",
+  "description": "Reproductor Android local: biblioteca Music/Viaje AMO o carpeta seleccionada, géneros, búsqueda, favoritos, cola, aleatorio, repetición y reproducción multimedia en segundo plano. Sin permiso de Internet ni pistas incluidas.",
+  "category": "Multimedia",
+  "audience": "team",
+  "featured": false,
+  "status": "candidate",
+  "supported_platforms": [
+    "android"
+  ],
+  "source": {
+    "visibility": "public",
+    "repository": "amoedo7/StoreAMO-Catalog"
+  },
+  "distribution": {
+    "repository": "amoedo7/StoreAMO-Catalog",
+    "mode": "direct-artifacts"
+  },
+  "store": {
+    "homepage": "https://desarrollamo.com.ar",
+    "screenshots": [],
+    "notes": "0.1.0 candidata de viaje: compilación y pruebas de metadatos correctas; prueba física pendiente. APK con firma debug de CI: la continuidad de firma de futuras versiones no está garantizada; podría requerir desinstalación/reinstalación. Los archivos de música de la carpeta compartida no forman parte del APK."
+  },
+  "verification": {
+    "policy": "storeamo-default-v1",
+    "required_checks": [
+      "integrity",
+      "application-id",
+      "signature",
+      "permissions",
+      "tests",
+      "https",
+      "device-smoke"
+    ]
+  },
+  "artifacts": [
+    {
+      "platform": "android",
+      "arch": "universal",
+      "format": "apk",
+      "version": "0.1.0",
+      "version_code": "1",
+      "url": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/public-artifacts/musicamo/0.1.0/MusicAMO-0.1.0-debug.apk",
+      "sha256": "68cb8cc25e93c0ccc0d22de2e3d5df88d590c8f2055d65df99caf46c6aae4e40",
+      "size_bytes": 29317,
+      "min_os": "Android 8.0 (API 26)",
+      "application_id": "com.desarrollamo.musicamo",
+      "signing_cert_sha256": "14e6e39c1b010b32b1257c2b894ff8476eed50ee1ca45babe26d257fd776822b",
+      "verified": false,
+      "verification_report": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/verification-reports/musicamo-v0.1.0.json",
+      "release_url": "https://github.com/amoedo7/StoreAMO-Catalog/actions/runs/52289972612",
+      "source": "distribution-registry"
+    }
+  ]
+}

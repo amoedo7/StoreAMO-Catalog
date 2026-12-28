@@ -1,0 +1,27 @@
+{
+  "schema": "storeamo.verification.v1",
+  "job_id": "MusicAMO-CI-52289972612",
+  "app_id": "musicamo",
+  "name": "MusicAMO",
+  "version": "0.1.0",
+  "status": "candidate",
+  "checks": {
+    "logic_tests": true,
+    "android_build": true,
+    "apk_integrity": true,
+    "application_id": true,
+    "version": true,
+    "signature": true,
+    "permissions_review": true,
+    "https_public_download": false,
+    "device_smoke": false,
+    "update_continuity": false
+  },
+  "artifact": {
+    "url": "https://raw.githubusercontent.com/amoedo7/StoreAMO-Catalog/main/public-artifacts/musicamo/0.1.0/MusicAMO-0.1.0-debug.apk",
+    "sha256": "68cb8cc25e93c0ccc0d22de2e3d5df88d590c8f2055d65df99caf46c6aae4e40",
+    "size_bytes": 29317,
+    "signing_cert_sha256": "14e6e39c1b010b32b1257c2b894ff8476eed50ee1ca45babe26d257fd776822b"
+  },
+  "note": "GitHub Actions run 52289972612 success. Manifest: audio/media notifications/foreground playback/wake lock; no INTERNET. Firma debug de CI no permanente. Prueba física e instalación no verificadas; conexión Termux interrumpida."
+}
